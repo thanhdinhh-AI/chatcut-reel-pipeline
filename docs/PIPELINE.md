@@ -7,6 +7,10 @@ Verified end to end on **five reels across four unrelated shoots** — different
 speakers-in-frame, rooms, lighting, framing, source lengths (75s to 13 min) and
 content types (ad read, testimonial, tutorial, sponsor spot).
 
+> **Before running this, read the Known gaps section in [../README.md](../README.md).**
+> Colour grading, subject tracking and any visual treatment beyond captions are
+> not built. The output is a correct cut, not a finished-looking short.
+
 ---
 
 ## The eleven steps
@@ -204,10 +208,26 @@ Sample **at least 3 points per clip**, including short ones. One midpoint sample
 gave f=0.469 on a clip whose real range was 0.385–0.406, and that single bad
 number made every cut pop.
 
-Full-bleed beats letterboxing even on wide shots — tested directly on a wide
-establishing shot, where cropping kept the subject readable *and* kept the
-relevant background in frame, while letterboxing made him too small to read on a
-phone.
+**Full-bleed is the default, not the rule.** Crop first, but check what the
+speaker is referring to before you commit.
+
+The base crop shows only about **32% of source width** (1080/3413), centred on
+`f`. Anything further than ~0.16 of frame width from `f` is outside the picture.
+So the test is arithmetic, not taste: note where on screen the objects he names
+actually sit, and compare against that window.
+
+- Speaker references nothing outside the crop → full-bleed.
+- Speaker names, points at, or demonstrates something that falls outside it →
+  the wide composition *is* the content. Letterbox it, or use the hybrid wide
+  (`reference/crop-geometry.md`) which shows ~66% of source width.
+
+This corrects an earlier version of this doc, which claimed full-bleed wins
+universally on the strength of one wide establishing shot where the speaker
+discussed window light and the window happened to sit close to him. It does not
+generalise: on a later tutorial the same reasoning cropped out the tripod and
+phone the speaker was naming on camera, at 0.66-0.70 of frame width. Published
+tutorials from the same channel letterbox exactly those shots, for exactly this
+reason.
 
 When a clip's range is genuinely wide because the subject *moves*, do not average
 it. Split the clip at a natural pause and give each piece its own crop; the pause

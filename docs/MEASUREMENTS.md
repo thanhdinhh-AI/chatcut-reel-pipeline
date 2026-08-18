@@ -116,7 +116,6 @@ After repair, HF peaks *before* the cut and decays through it:
 - Probe both sides of the cut; probe both frequency bands
 - Measure the assembled cut, not the raw source
 - Below ~5 frames removed, adjacent clips must share scale and position
-- Full-bleed 9:16 beats letterboxing, even on wide shots
 - Pre-roll plus a short fade-in on clip 1, every time
 
 **Did not generalise — measure your own:**
@@ -128,3 +127,6 @@ After repair, HF peaks *before* the cut and decays through it:
 - Crop offset `f` (0.36 to 0.56, and one clip needed two different values
   because the subject walked across frame)
 - Gain (+15.4 to +20 dB)
+- **Whether full-bleed beats letterboxing.** An earlier version of this file
+  listed "full-bleed wins even on wide shots" as universal. It is not. See the
+  correction in `docs/PIPELINE.md` step 7 and `reference/crop-geometry.md`.

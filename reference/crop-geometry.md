@@ -19,11 +19,30 @@ born vertical and the cover-fit trap never arises.
 
 ## Full-bleed vs letterbox
 
-Full-bleed wins even on wide shots. Tested directly on a wide establishing shot
-where the speaker was discussing window light, expecting the crop to lose the
-window: the crop kept him readable *and* kept window light in frame, while
-letterboxing made him too small to read on a phone. Letterbox only if the frame
-carries information that genuinely cannot survive a crop.
+Full-bleed is the default. It is not universal, and the exception is
+computable rather than a judgement call.
+
+| | visible fraction of source width | window around `f` |
+|---|---|---|
+| base (3413) | 1080/3413 = **31.6%** | f ± 0.158 |
+| punch (3720) | 1080/3720 = **29.0%** | f ± 0.145 |
+| hybrid wide (1641 x 923) | 1080/1641 = **65.8%** | f ± 0.329 |
+
+Note where the objects the speaker names actually sit as a fraction of frame
+width. If any of them fall outside the window for your chosen crop, full-bleed
+will silently delete the thing being talked about.
+
+- Nothing referenced outside the window → full-bleed.
+- Something referenced outside it → letterbox, or use the hybrid wide.
+
+**This corrects an earlier version of this file**, which said full-bleed wins
+even on wide shots. That came from a single test: a wide establishing shot where
+the speaker discussed window light, and the crop happened to retain the window
+because it sat close to him. On a later tutorial the identical reasoning cropped
+out the tripod and phone the speaker was naming, sitting at 0.66-0.70 of frame
+width while `f` was around 0.40. Published tutorials from the same channel
+letterbox those shots deliberately: on a teaching wide, the composition is the
+lesson.
 
 ## The punch pattern, and the stutter it can cause
 

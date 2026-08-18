@@ -19,6 +19,30 @@ The measurements exist because a reviewer kept catching things the checks
 missed — a chopped word, a stutter, a CTA that flashed by. Each catch produced a
 new instrument, and the instruments are the actual deliverable.
 
+## Known gaps
+
+Read this before you run anything, so you know what the output will not include.
+These are unbuilt stages, not bugs, and reporting them back is wasted effort.
+
+**No colour grading.** There is no grading stage anywhere in the twelve steps.
+Delivered files measure luma YAVG median **57/255** and saturation SATAVG **3.2**,
+which is objectively flat and dark next to a finished short. Source shot on a
+Canon log profile (`yuv422p10le`, `color_transfer=unknown`) always needed a
+transform, and this pipeline never applies one. `builtin:canon-log3-709` applied
+per item is the untested lead.
+
+**No subject tracking.** Every crop is a static rectangle chosen once per clip.
+When the speaker moves inside a clip, the frame does not follow. The only
+workaround in here is to split at a natural pause and give each piece its own
+crop, which is manual and only works where a pause exists.
+
+**No visual treatment beyond captions.** No b-roll, no cutaways, no in-clip
+motion. Selection, reframe and captions is the whole of it.
+
+**Nobody outside the author has run this end to end.** Every "verified" in these
+docs was verified by the person who wrote them. If you are the second person
+through, expect to find things these instruments do not check for.
+
 ## Start here
 
 - **[docs/PIPELINE.md](docs/PIPELINE.md)** — the full twelve-step process with

@@ -1,0 +1,32 @@
+# ---- Media never belongs in this repo ----
+# Source footage and renders are client assets. This toolkit is the process,
+# not the material. Keep every byte of video/audio out of git.
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.mxf
+*.MXF
+*.wav
+*.WAV
+*.mp3
+*.m4a
+*.jpg
+*.jpeg
+*.png
+work/
+media/
+out/
+
+# ---- Secrets ----
+.env
+.env.*
+*.key
+*.pem
+credentials*.json
+token*.json
+
+# ---- Junk ----
+.DS_Store
+Thumbs.db
+node_modules/

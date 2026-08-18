@@ -1,0 +1,25 @@
+{
+  "_comment": "Settings verified across 5 reels. Apply in this order: enable -> style -> layout -> refresh.",
+  "enable": { "action": "enable" },
+  "style": {
+    "font": "Anton",
+    "sizePx": 78,
+    "color": "#B4AEC6",
+    "opacity": 0.95,
+    "strokeWidth": 5,
+    "strokeOpacity": 0.95,
+    "highlightColor": "#FFFFFF",
+    "textTransform": "uppercase",
+    "shadowStrength": 40,
+    "_comment": "color must be DIMMER than highlightColor or the active-word highlight is invisible. Setting both to #FFFFFF is the mistake; the tool warns but still applies it."
+  },
+  "layout": {
+    "left": 90,
+    "top": 1210,
+    "width": 900,
+    "height": 300,
+    "_comment": "Keeps clear of Instagram's bottom UI. Leaves room for a lower third at top 975 (height 210)."
+  },
+  "pagination": "leave on auto",
+  "_pagination_note": "Forcing max-characters low re-paginates across phrase boundaries and produces nonsense cards ('THEY'RE LOOK'). Auto produced clean phrase-shaped cards on every reel."
+}
